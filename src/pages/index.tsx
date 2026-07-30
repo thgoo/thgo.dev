@@ -24,7 +24,7 @@ const IndexPage = () => (
           <p className="mt-5 text-center text-xs md:text-base lg:text-left">
             From crafting algorithms to perfecting user experiences, writing
             code with creativity and commitment. If you need a software
-            engineer, look no further —I'm your guy.
+            engineer, look no further, I'm your guy.
           </p>
         </div>
       </div>
